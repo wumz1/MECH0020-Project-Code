@@ -1,0 +1,145 @@
+{
+  "current_defaults": {
+    "preset_name": "current_defaults",
+    "session_name": "current_defaults_live",
+    "mode": "constant",
+    "fps": 60.0,
+    "duration_s": 3.0,
+    "continuous": false,
+    "display": {
+      "max_width_px": 960,
+      "max_height_px": 540,
+      "plot_refresh_hz": 10.0
+    },
+    "camera": {
+      "width_px": 1920,
+      "height_px": 1080,
+      "focal_px": 8000.0
+    },
+    "ball": {
+      "radius_px": 420,
+      "radius_cm": 2.625,
+      "dot_radius_cm": 0.12,
+      "num_dots": 42,
+      "base_bgr": [
+        235,
+        235,
+        228
+      ],
+      "supersample": 2
+    },
+    "spin": {
+      "rpm": 35.0,
+      "axis_cam": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "motion": {
+      "position0_xy_m": [
+        0.0,
+        0.0
+      ],
+      "velocity_m_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravity_m_s2": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "estimators": {
+      "filter_kind": "causal_vec_kalman",
+      "velocity_window_s": 0.25
+    },
+    "tracking": {
+      "pose_method": "pnp",
+      "dot_detection_mode": "geom_assign",
+      "dot_tol": 10,
+      "dot_track_radius_px": 0.0,
+      "circle_compensate_mode": "none",
+      "pnp_max_rim_ratio": 0.9,
+      "pnp_use_ransac": false,
+      "pnp_max_pred_err_px": 0.0,
+      "spherelift_min_view_cos": 0.35,
+      "ortho_track_xy_rot_deg": 0,
+      "overlay_axis_mode": "3d",
+      "show_dot_labels": false
+    },
+    "record": {
+      "enabled": false,
+      "output_root": "C:\\Users\\User\\Downloads\\INDIVIDUAL_PROJECT_UPDATED\\INDIVIDUAL PROJECT\\app\\out",
+      "save_preview_video": true,
+      "save_live_overlay_video": true
+    }
+  },
+  "test_01_axis_z_rpm_30": {
+    "preset_name": "test_01_axis_z_rpm_30",
+    "session_name": "test_01_axis_z_rpm_30_live",
+    "mode": "constant",
+    "spin": {
+      "axis_cam": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rpm": 30.0
+    }
+  },
+  "test_02_axis_x_rpm_35": {
+    "preset_name": "test_02_axis_x_rpm_35",
+    "session_name": "test_02_axis_x_rpm_35_live",
+    "mode": "constant",
+    "spin": {
+      "axis_cam": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rpm": 35.0
+    }
+  },
+  "test_03_axis_y_rpm_40": {
+    "preset_name": "test_03_axis_y_rpm_40",
+    "session_name": "test_03_axis_y_rpm_40_live",
+    "mode": "constant",
+    "spin": {
+      "axis_cam": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "rpm": 40.0
+    }
+  },
+  "test_04_axis_diag_rpm_45": {
+    "preset_name": "test_04_axis_diag_rpm_45",
+    "session_name": "test_04_axis_diag_rpm_45_live",
+    "mode": "constant",
+    "spin": {
+      "axis_cam": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rpm": 45.0
+    }
+  },
+  "test_05_axis_mixed_rpm_33": {
+    "preset_name": "test_05_axis_mixed_rpm_33",
+    "session_name": "test_05_axis_mixed_rpm_33_live",
+    "mode": "constant",
+    "spin": {
+      "axis_cam": [
+        1.0,
+        -2.0,
+        0.5
+      ],
+      "rpm": 33.0
+    }
+  }
+}
